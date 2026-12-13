@@ -95,12 +95,6 @@ Individual events and webhooks the provider emits.
 
 - [/statuspage/webhook](https://apis.io/channels/statuspage/statuspage-webhook/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/statuspage/](https://apis.io/graphqls/statuspage/statuspage-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -114,11 +108,18 @@ Postman and Open Collection request collections.
 - [Statuspage REST API](https://apis.io/collections/statuspage/open-statuspage/)
 - [Statuspage REST Pages API](https://apis.io/collections/statuspage/open-statuspage-pages-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Statuspage Pages Api Phrasing Overlay](https://apis.io/overlays/statuspage/statuspage-pages-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Statuspage — asyncapi rules](https://apis.io/rules/statuspage/statuspage-asyncapi-spectral-rules/)
+- [Statuspage API Rules](https://apis.io/rules/statuspage/statuspage-rules/)
 
 #### Security (4)
 
@@ -129,30 +130,43 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Statuspage Trust Center](https://apis.io/security/statuspage/statuspage-trust-center/)
 - [Statuspage Vulnerability Disclosure](https://apis.io/security/statuspage/statuspage-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Statuspage Plans Pricing](https://apis.io/plans/statuspage/statuspage-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.atlassian.com/software/statuspage)
 - [Documentation](https://support.atlassian.com/statuspage/)
+- [Getting started](https://developer.atlassian.com/cloud/jira/platform/getting-started-with-connect/)
 - [Pricing](https://www.atlassian.com/software/statuspage/pricing)
 - [Support](https://support.atlassian.com/statuspage/)
+- [Changelog](https://developer.atlassian.com/changelog/)
+- [Blog](https://www.atlassian.com/blog)
+- [Security](https://www.atlassian.com/software/jira/security)
+- [Compliance](https://www.atlassian.com/trust)
+- [Privacy policy](https://www.atlassian.com/legal/privacy-policy)
 - [GitHub](https://github.com/StatusPage)
+- [Status](https://status.developer.atlassian.com)
 
 ## API Evangelist rating
 
-**Kin Score 33.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 49.2 |
+| Discoverability | 64.3 |
+| Contract quality | 50.8 |
 | Contract governance | 11.4 |
-| Operational transparency | 2.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 25.0 |
+| Access clarity | 25.5 |
 
-**Agent readiness 18.3** — agent-aware
+**Agent readiness 19.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,7 +179,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -175,6 +189,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
